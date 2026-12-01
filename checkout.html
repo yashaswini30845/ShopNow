@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNow - Checkout</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="bg-pink-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="/" class="text-3xl font-bold text-pink-600">
+                ShopNow
+            </a>
+
+            <a href="/cart.html" class="text-pink-600 hover:underline">
+                Back to Cart
+            </a>
+        </nav>
+    </header>
+
+    <!-- Checkout -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 py-10">
+
+        <h1 class="text-3xl font-bold text-pink-700 mb-2">
+            Checkout
+        </h1>
+
+        <p class="text-gray-500 mb-8">
+            Complete your details below to place your order.
+        </p>
+
+        <form id="checkout-form">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+                <!-- Customer Details -->
+                <div class="lg:col-span-2 space-y-6">
+
+                    <!-- Contact Information -->
+                    <section class="bg-white rounded-xl shadow-md p-6">
+                        <h2 class="text-xl font-bold text-pink-700 mb-5">
+                            1. Contact Information
+                        </h2>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+                            <div>
+                                <label for="full-name" class="block font-medium mb-2">
+                                    Full Name *
+                                </label>
+                                <input
+                                    type="text"
+                                    id="full-name"
+                                    name="fullName"
+                                    placeholder="Enter your full name"
+                                    required
+                                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-400">
+                            </div>
+
+                            <div>
+                                <label for="email" class="block font-medium mb-2">
+                                    Email Address *
+                                </label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="example@gmail.com"
+                                    required
+                                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-400">
+                            </div>
+
+                            <div>
+                                <label for="phone" class="block font-medium mb-2">
+                                    Mobile Number *
+                                </label>
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    placeholder="Enter 10-digit mobile number"
+                                    pattern="[0-9]{10}"
+                                    maxlength="10"
+                                    required
+                                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-400">
+                            </div>
+
+                        </div>
+                    </section>
+
+                    <!-- Delivery Address -->
+                    <section class="bg-white rounded-xl shadow-md p-6">
+                        <h2 class="text-xl font-bold text-pink-700 mb-5">
+                            2. Delivery Address
+                        </h2>
+
+                        <div class="space-y-5">
+
+                            <div>
+                                <label for="address" class="block font-medium mb-2">
+                                    House No. / Street Address *
+                                </label>
+                                <textarea
+                                    id="address"
+                                    name="address"
+                                    rows="3"
+                                    placeholder="Enter your house number, street and area"
+                                    required
+                                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-400"></textarea>
+                            </div>
+
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+                                <div>
+                                    <label for="city" class="block font-medium mb-2">
+                                        City *
+                                    </label>
+                                    <input
+                                        type="text"
+                                        id="city"
+                                        name="city"
+                                        placeholder="Enter city"
+                                        required
+                                        class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-400">
+                                </div>
+
+                                <div>
+                                    <label for="state" class="block font-medium mb-2">
+                                        State *
+                                    </label>
+                                    <select
+                                        id="state"
+                                        name="state"
+                                        required
+                                        class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-400">
+
+                                        <option value="">Select State</option>
+                                        <option>Andhra Pradesh</option>
+                                        <option>Arunachal Pradesh</option>
+                                        <option>Assam</option>
+                                        <option>Bihar</option>
+                                        <option>Chhattisgarh</option>
+                                        <option>Goa</option>
+                                        <option>Gujarat</option>
+                                        <option>Haryana</option>
+                                        <option>Himachal Pradesh</option>
+                                        <option>Jharkhand</option>
+                                        <option>Karnataka</option>
+                                        <option>Kerala</option>
+                                        <option>Madhya Pradesh</option>
+                                        <option>Maharashtra</option>
+                                        <option>Manipur</option>
+                                        <option>Meghalaya</option>
+                                        <option>Mizoram</option>
+                                        <option>Nagaland</option>
+                                        <option>Odisha</option>
+                                        <option>Punjab</option>
+                                        <option>Rajasthan</option>
+                                        <option>Sikkim</option>
+                                        <option>Tamil Nadu</option>
+                                        <option>Telangana</option>
+                                        <option>Tripura</option>
+                                        <option>Uttar Pradesh</option>
+                                        <option>Uttarakhand</option>
+                                        <option>West Bengal</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="pincode" class="block font-medium mb-2">
+                                        PIN Code *
+                                    </label>
+                                    <input
+                                        type="text"
+                                        id="pincode"
+                                        name="pincode"
+                                        placeholder="6-digit PIN code"
+                                        pattern="[0-9]{6}"
+                                        maxlength="6"
+                                        required
+                                        class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-400">
+                                </div>
+
+                                <div>
+                                    <label for="landmark" class="block font-medium mb-2">
+                                        Landmark (Optional)
+                                    </label>
+                                    <input
+                                        type="text"
+                                        id="landmark"
+                                        name="landmark"
+                                        placeholder="Nearby landmark"
+                                        class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-400">
+                                </div>
+
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Payment Method -->
+                    <section class="bg-white rounded-xl shadow-md p-6">
+                        <h2 class="text-xl font-bold text-pink-700 mb-5">
+                            3. Payment Method
+                        </h2>
+
+                        <div class="space-y-4">
+
+                            <label class="flex items-center gap-3 border rounded-lg p-4 cursor-pointer hover:bg-pink-50">
+                                <input
+                                    type="radio"
+                                    name="payment"
+                                    value="Cash on Delivery"
+                                    checked
+                                    required
+                                    class="accent-pink-600">
+                                <div>
+                                    <p class="font-semibold">Cash on Delivery</p>
+                                    <p class="text-sm text-gray-500">
+                                        Pay when your order arrives.
+                                    </p>
+                                </div>
+                            </label>
+
+                            <label class="flex items-center gap-3 border rounded-lg p-4 cursor-pointer hover:bg-pink-50">
+                                <input
+                                    type="radio"
+                                    name="payment"
+                                    value="UPI"
+                                    class="accent-pink-600">
+                                <div>
+                                    <p class="font-semibold">UPI Payment</p>
+                                    <p class="text-sm text-gray-500">
+                                        Pay using UPI through a secure payment provider.
+                                    </p>
+                                </div>
+                            </label>
+
+                            <label class="flex items-center gap-3 border rounded-lg p-4 cursor-pointer hover:bg-pink-50">
+                                <input
+                                    type="radio"
+                                    name="payment"
+                                    value="Credit/Debit Card"
+                                    class="accent-pink-600">
+                                <div>
+                                    <p class="font-semibold">Credit / Debit Card</p>
+                                    <p class="text-sm text-gray-500">
+                                        Card payments require a secure payment gateway.
+                                    </p>
+                                </div>
+                            </label>
+
+                        </div>
+                    </section>
+
+                </div>
+
+                <!-- Order Summary -->
+                <aside class="lg:col-span-1">
+                    <div class="bg-white rounded-xl shadow-md p-6 sticky top-6">
+
+                        <h2 class="text-xl font-bold text-pink-700 mb-5">
+                            Order Summary
+                        </h2>
+
+                        <div id="cart-items" class="space-y-4">
+                            <p class="text-gray-500">
+                                Loading your products...
+                            </p>
+                        </div>
+
+                        <div class="border-t mt-6 pt-5 space-y-3">
+
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Subtotal</span>
+                                <span id="cart-subtotal" class="font-semibold">
+                                    ₹0.00
+                                </span>
+                            </div>
+
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Delivery</span>
+                                <span class="font-semibold text-green-600">
+                                    Free
+                                </span>
+                            </div>
+
+                            <div class="flex justify-between border-t pt-4">
+                                <span class="text-lg font-bold">Total</span>
+                                <span id="cart-total" class="text-xl font-bold text-pink-600">
+                                    ₹0.00
+                                </span>
+                            </div>
+
+                        </div>
+
+                        <button
+                            type="submit"
+                            id="place-order"
+                            class="w-full mt-7 bg-pink-600 text-white font-bold py-3 rounded-lg hover:bg-pink-700 transition">
+                            Place Order
+                        </button>
+
+                        <p class="text-xs text-gray-500 text-center mt-4">
+                            By placing your order, you agree to our terms and conditions.
+                        </p>
+
+                        <a href="/cart.html"
+                           class="block text-center text-pink-600 hover:underline mt-5">
+                            Return to Cart
+                        </a>
+
+                    </div>
+                </aside>
+
+            </div>
+        </form>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-pink-700 text-white text-center py-6 mt-10">
+        © 2026 ShopNow. All rights reserved.
+    </footer>
+
+    <script type="module" src="/src/js/checkout.js"></script>
+
+</body>
+</html>

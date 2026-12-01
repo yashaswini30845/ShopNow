@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNow - My Orders</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="bg-pink-50 text-gray-800">
+
+    <header class="bg-white shadow-md">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center flex-wrap gap-4">
+            <a href="/" class="text-3xl font-bold text-pink-600">
+                ShopNow
+            </a>
+
+            <div class="flex items-center gap-5 flex-wrap">
+                <a href="/" class="hover:text-pink-600">Home</a>
+                <a href="/cart.html" class="hover:text-pink-600">Cart</a>
+                <a href="/wishlist.html" class="hover:text-pink-600">Wishlist</a>
+                <a href="/orders.html" class="text-pink-600 font-bold">My Orders</a>
+                
+                <a href="/profile.html" class="hover:text-pink-600">Profile</a>
+
+                <button
+                    id="logout-btn"
+                    type="button"
+                    class="bg-pink-600 text-white px-5 py-2 rounded-full hover:bg-pink-700">
+                    Logout
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10">
+        <h1 class="text-3xl font-bold text-pink-700 mb-3">
+            My Orders 📦
+        </h1>
+
+        <p class="text-gray-600 mb-8">
+            View your purchases, order details and tracking information.
+        </p>
+
+        <div id="orders-container">
+            <p class="text-gray-500">Loading your orders...</p>
+        </div>
+    </main>
+
+    <footer class="bg-pink-700 text-white text-center py-6 mt-10">
+        © 2026 ShopNow. All rights reserved.
+    </footer>
+
+    <script type="module" src="/src/js/orders.js"></script>
+</body>
+</html>

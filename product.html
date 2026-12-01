@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNow - Product Details</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="bg-pink-50 text-gray-800">
+
+    
+    <header class="bg-white shadow-md">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="/" class="text-3xl font-bold text-pink-600">
+                ShopNow
+            </a>
+
+            <div class="flex gap-6 items-center">
+                <a href="/" class="hover:text-pink-600">Home</a>
+                <a href="/login.html" class="hover:text-pink-600">Login</a>
+                <a href="/checkout.html"
+                   class="bg-pink-600 text-white px-5 py-2 rounded-full">
+                    Cart (<span id="cart-count">0</span>)
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    
+    <main class="max-w-7xl mx-auto px-6 py-12">
+
+        <a href="/" class="text-pink-600 hover:underline">
+            ← Back to Home
+        </a>
+
+        <div id="product-details"
+             class="mt-8 bg-white rounded-2xl shadow-lg p-8">
+
+            <p class="text-center text-gray-500">
+                Loading product details...
+            </p>
+
+        </div>
+
+    </main>
+
+    
+    <footer class="bg-pink-700 text-white text-center py-6">
+        © 2026 ShopNow. All rights reserved.
+    </footer>
+
+    <script type="module" src="/src/js/product-details.js"></script>
+
+</body>
+</html>

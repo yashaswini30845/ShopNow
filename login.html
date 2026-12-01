@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNow - Login</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="bg-pink-50 min-h-screen">
+
+  
+    <header class="bg-white shadow-md">
+        <nav class="max-w-7xl mx-auto px-6 py-4">
+            <a href="/" class="text-3xl font-bold text-pink-600">
+                ShopNow
+            </a>
+        </nav>
+    </header>
+
+  
+    <main class="flex justify-center items-center px-6 py-16">
+
+        <div class="bg-white shadow-xl rounded-2xl p-8 w-full max-w-md">
+
+            <h1 class="text-3xl font-bold text-pink-700 text-center mb-3">
+                Welcome Back!
+            </h1>
+
+            <p class="text-gray-500 text-center mb-8">
+                Login to your ShopNow account
+            </p>
+
+            <form id="login-form" class="space-y-5">
+
+                <div>
+                    <label for="email" class="block font-semibold mb-2">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        required
+                        placeholder="Enter your email"
+                        class="w-full border border-pink-200 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-500"
+                    >
+                </div>
+
+                <div>
+                    <label for="password" class="block font-semibold mb-2">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        required
+                        placeholder="Enter your password"
+                        class="w-full border border-pink-200 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-500"
+                    >
+                </div>
+
+                <p id="login-message" class="text-sm"></p>
+
+                <button
+                    type="submit"
+                    class="w-full bg-pink-600 text-white py-3 rounded-lg font-semibold hover:bg-pink-700">
+                    Login
+                </button>
+
+            </form>
+
+            <p class="text-center text-gray-600 mt-6">
+                Don't have an account?
+
+                <a href="/register.html"
+                   class="text-pink-600 font-semibold hover:underline">
+                    Register
+                </a>
+            </p>
+
+        </div>
+
+    </main>
+
+ <script type="module" src="/src/js/login.js"></script>
+</body>
+</html>

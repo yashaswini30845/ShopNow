@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Cart - ShopNow</title>
+
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="bg-pink-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <a href="/" class="text-3xl font-bold text-pink-600">
+                ShopNow
+            </a>
+
+            <div class="flex items-center gap-6">
+
+                <a href="/" class="hover:text-pink-600">Home</a>
+
+                <a href="/cart.html" class="text-pink-600 font-semibold">
+                    Cart
+                    <span id="cart-count"
+                        class="bg-pink-600 text-white text-xs rounded-full px-2 py-1">
+                        0
+                    </span>
+                </a>
+
+                <a href="/wishlist.html" class="hover:text-pink-600">
+                    Wishlist
+                </a>
+
+                <a href="/orders.html" class="hover:text-pink-600">
+                    My Orders
+                </a>
+
+                <a href="/account.html" class="hover:text-pink-600">
+                    My Account
+                </a>
+
+                <button id="logout-btn"
+                    class="bg-pink-600 text-white px-5 py-2 rounded-full hover:bg-pink-700">
+                    Logout
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Cart Section -->
+    <main class="max-w-7xl mx-auto px-6 py-12">
+
+        <h1 class="text-3xl font-bold text-pink-700 mb-8">
+            My Shopping Cart
+        </h1>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+            <!-- Cart Products -->
+            <section class="lg:col-span-2">
+
+                <div id="cart-items" class="space-y-5">
+
+                    <p class="text-gray-500">
+                        Loading cart...
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- Order Summary -->
+            <aside class="bg-white rounded-xl shadow-md p-6 h-fit">
+
+                <h2 class="text-2xl font-bold text-pink-700 mb-6">
+                    Order Summary
+                </h2>
+
+                <div class="flex justify-between mb-4">
+
+                    <span>Subtotal</span>
+
+                    <span id="cart-subtotal" class="font-semibold">
+                        ₹0.00
+                    </span>
+
+                </div>
+
+                <div class="flex justify-between mb-4">
+
+                    <span>Delivery</span>
+
+                    <span class="text-green-600">
+                        Free
+                    </span>
+
+                </div>
+
+                <hr class="my-4">
+
+                <div class="flex justify-between text-lg font-bold mb-6">
+
+                    <span>Total</span>
+
+                    <span id="cart-total" class="text-pink-600">
+                        ₹0.00
+                    </span>
+
+                </div>
+
+                <a href="/checkout.html"
+                    id="checkout-btn"
+                    class="block text-center bg-pink-600 text-white py-3 rounded-lg hover:bg-pink-700">
+                    Proceed to Checkout
+                </a>
+
+                <a href="/"
+                    class="block text-center text-pink-600 mt-5 hover:underline">
+                    Continue Shopping
+                </a>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="bg-pink-700 text-white text-center py-6">
+
+        <p>© 2026 ShopNow. All rights reserved.</p>
+
+    </footer>
+
+
+    <script type="module" src="/src/js/cart-page.js"></script>
+
+</body>
+</html>

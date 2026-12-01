@@ -1,0 +1,25 @@
+
+@import "tailwindcss";
+
+/* ShopNow Custom Styles */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+a {
+    transition: all 0.2s ease-in-out;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+}
